@@ -1,3 +1,12 @@
+# HOST / DOMAIN
+HOST,time.asia.apple.com
+HOST,kt-prod.ess.apple.com
+HOST,api.apple-cloudkit.com
+HOST,gateway.icloud.com
+HOST,apps.apple.com
+HOST,itunes.apple.com
+
+# HOST-KEYWORD
 HOST-KEYWORD,apple-support.akadns.net
 HOST-KEYWORD,apple.com.akadns.net
 HOST-KEYWORD,apple.com.edgekey.net
@@ -7,6 +16,8 @@ HOST-KEYWORD,testflight
 HOST-KEYWORD,icloud.com.akadns.net
 HOST-KEYWORD,push.apple.com
 HOST-KEYWORD,caldav.icloud.com
+
+# IP-CIDR
 IP-CIDR,139.178.128.0/18,no-resolve
 IP-CIDR,144.178.0.0/19,no-resolve
 IP-CIDR,144.178.36.0/22,no-resolve
@@ -16,10 +27,9 @@ IP-CIDR,198.183.17.0/24,no-resolve
 IP-CIDR,205.180.175.0/24,no-resolve
 IP-CIDR,63.92.224.0/19,no-resolve
 IP-CIDR,65.199.22.0/23,no-resolve
-USER-AGENT,*FindMyiPhone?
-USER-AGENT,*Music?
+
+# USER-AGENT
 USER-AGENT,*WeatherFoundation*
-USER-AGENT,*com.apple.Maps?
 USER-AGENT,*com.apple.mobileme.fmip1
 USER-AGENT,FMDClient*
 USER-AGENT,FMFD*
@@ -39,6 +49,8 @@ USER-AGENT,com.apple.news*
 USER-AGENT,com.apple.trustd*
 USER-AGENT,AppleTV*
 USER-AGENT,com.apple.tv*
+
+# PROCESS-NAME
 PROCESS-NAME,CoreLocationAgent
 PROCESS-NAME,WeatherWidget
 PROCESS-NAME,apsd
@@ -52,7 +64,3 @@ PROCESS-NAME,com.apple.geod
 PROCESS-NAME,Music
 PROCESS-NAME,LookupViewService
 PROCESS-NAME,TV
-# > AppStore
-HOST,apps.apple.com
-HOST,itunes.apple.com
-host, time.asia.apple.com
