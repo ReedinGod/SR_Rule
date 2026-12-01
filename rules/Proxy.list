@@ -4,7 +4,7 @@
 
 # HOST
 host,www.audubon.org
-#HOST,a248.e.akamai.net
+HOST,a248.e.akamai.net
 HOST,a771.dscq.akamai.net
 HOST,addons.mozilla.org
 HOST,assets1.xboxlive.com
