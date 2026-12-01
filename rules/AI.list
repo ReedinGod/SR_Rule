@@ -7,19 +7,19 @@
 # HOST-KEYWORD: 3
 # HOST-SUFFIX: 7
 # TOTAL: 13
-HOST,ai.google.dev,Gemini
-HOST,alkalimakersuite-pa.clients6.google.com,Gemini
-HOST,makersuite.google.com,Gemini
-HOST-SUFFIX,bard.google.com,Gemini
-HOST-SUFFIX,deepmind.com,Gemini
-HOST-SUFFIX,deepmind.google,Gemini
-HOST-SUFFIX,gemini.google.com,Gemini
-HOST-SUFFIX,generativeai.google,Gemini
-HOST-SUFFIX,proactivebackend-pa.googleapis.com,Gemini
-HOST-SUFFIX,apis.google.com,Gemini
-HOST-KEYWORD,colab,Gemini
-HOST-KEYWORD,developerprofiles,Gemini
-HOST-KEYWORD,generativelanguage,Gemini
+HOST,alkalimakersuite-pa.clients6.google.com,🤖️ 人工智能
+HOST,makersuite.google.com,🤖️ 人工智能
+HOST-SUFFIX,ai.google.dev,🤖️ 人工智能
+HOST-SUFFIX,aistudio.google.com,🤖️ 人工智能
+HOST-SUFFIX,alkali.google.com,🤖️ 人工智能
+HOST-SUFFIX,apis.google.com,🤖️ 人工智能
+HOST-SUFFIX,bard.google.com,🤖️ 人工智能
+HOST-SUFFIX,deepmind.com,🤖️ 人工智能
+HOST-SUFFIX,deepmind.google,🤖️ 人工智能
+HOST-SUFFIX,gemini.google.com,🤖️ 人工智能
+HOST-SUFFIX,generativeai.google,🤖️ 人工智能
+HOST-SUFFIX,generativelanguage.googleapis.com,🤖️ 人工智能
+HOST-SUFFIX,proactivebackend-pa.googleapis.com,🤖️ 人工智能
 # > xAI
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,periscope.tv
