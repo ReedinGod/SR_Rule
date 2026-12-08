@@ -17,7 +17,12 @@ HOST-KEYWORD,icloud.com.akadns.net
 HOST-KEYWORD,push.apple.com
 HOST-KEYWORD,caldav.icloud.com
 host-keyword, hkhkg2.icloud-content.com
-
+HOST-SUFFIX, apple.com, direct
+HOST-SUFFIX, icloud.com, direct
+HOST-SUFFIX, icloud-content.com, direct
+HOST-SUFFIX, mzstatic.com, direct
+HOST-SUFFIX, cdn-apple.com, direct
+HOST-SUFFIX, push.apple.com, direct
 # IP-CIDR
 IP-CIDR,139.178.128.0/18,no-resolve
 IP-CIDR,144.178.0.0/19,no-resolve
