@@ -20,6 +20,7 @@ HOST-SUFFIX,gemini.google.com,🤖️ 人工智能
 HOST-SUFFIX,generativeai.google,🤖️ 人工智能
 HOST-SUFFIX,generativelanguage.googleapis.com,🤖️ 人工智能
 HOST-SUFFIX,proactivebackend-pa.googleapis.com,🤖️ 人工智能
+HOST-SUFFIX,googleapis.com
 # > xAI
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,periscope.tv
