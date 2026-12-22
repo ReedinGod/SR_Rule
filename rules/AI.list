@@ -37,3 +37,11 @@ DOMAIN-SUFFIX,x.com
 # > OpenAI
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,openai.com
+# > muse
+HOST-SUFFIX, muse.ai
+HOST-SUFFIX, metaaivm.com
+HOST-SUFFIX, meta.ai
+HOST, ai.meta.com
+HOST-SUFFIX, meta.com
+HOST-SUFFIX, facebook.com
+HOST-SUFFIX, fbcdn.net
