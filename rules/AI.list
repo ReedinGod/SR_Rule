@@ -1,6 +1,6 @@
 # ==========================================================
 # Quantumult X 分流规则：ChatGPT (OpenAI) + Claude (Anthropic)
-# 更新：2026-11-24
+# 更新：2026-12-31
 # ==========================================================
 
 # > OpenAI
@@ -85,15 +85,17 @@ host-suffix,us5.datadoghq.com,OpenAI
 
 # > Muse
 
-HOST-SUFFIX, muse.ai, OpenAI
-HOST-SUFFIX, metaaivm.com, OpenAI
-HOST-SUFFIX, metaaiusercontent.com, OpenAI
-HOST-SUFFIX, meta.ai, OpenAI
-HOST-SUFFIX, meta.com, OpenAI
-HOST-SUFFIX, facebook.com, OpenAI
-HOST-SUFFIX, fbcdn.net, OpenAI
-HOST-SUFFIX, fbsbx.com, OpenAI
-host-suffix,museai.com,OpenAI
+HOST-SUFFIX, muse.ai
+HOST-SUFFIX, metaaivm.com
+HOST-SUFFIX, metaaiusercontent.com
+HOST-SUFFIX, meta.ai
+HOST-SUFFIX, meta.com
+HOST-SUFFIX, facebook.com
+HOST-SUFFIX, fbcdn.net
+HOST-SUFFIX, fbsbx.com
+host-suffix, museai.com,OpenAI
+host-suffix, hatch.metaaivm.com
+host-suffix, muse.ai
 
 # > 支付（订阅页打不开时再启用；会影响其他使用 Stripe 的网站）
 # host-suffix,stripe.com,OpenAI
